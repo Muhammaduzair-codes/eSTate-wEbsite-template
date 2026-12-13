@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Inquiry — Valencourt Estates</title>
+  <meta name="description" content="Submit a confidential acquisition mandate, property valuation request, or private viewing inquiry to Valencourt Estates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Valencourt Estates Home">
+        <span class="brand-name">Valencourt</span>
+        <span class="brand-tag">Private Estates &amp; Architecture</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Portfolio</a></li>
+          <li><a href="property-detail.html">Showcase</a></li>
+          <li><a href="about.html">The Firm</a></li>
+          <li><a href="agents.html">Advisors</a></li>
+          <li><a href="contact.html" aria-current="page">Inquire</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary btn-sm">Schedule Viewing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Private Inquiry</span>
+        </nav>
+        <span class="eyebrow">Confidential Client Intake</span>
+        <h1 class="display-title" style="margin-bottom: 0.75rem;">Begin a Private Consultation</h1>
+        <p class="lead">
+          Complete the structured brief below to schedule a private viewing, request off-market dossiers, or commission a confidential estate valuation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Private Estate Inquiry Form">
+      <div class="container contact-layout">
+        <!-- Proper Semantic HTML5 + CSS Form -->
+        <form class="estate-form" action="thank-you.html" method="get">
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">
+              <span class="legend-step">01</span>
+              Principal &amp; Contact Information
+            </legend>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name" class="form-label">Full Name <span class="req-mark">*</span></label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="full_name"
+                  class="form-control"
+                  placeholder="e.g. Julian Vance"
+                  autocomplete="name"
+                  minlength="2"
+                  required
+                >
+                <span class="field-hint">Principal or authorized family office representative.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="email" class="form-label">Email Address <span class="req-mark">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="name@privateoffice.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-hint">Used solely for dossier delivery and scheduling.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone" class="form-label">Direct Telephone <span class="req-mark">*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="+1 (310) 555-0194"
+                  autocomplete="tel"
+                  pattern="^\+?[0-9\s\-\(\)]{7,20}$"
+                  required
+                >
+                <span class="field-hint">Include country code for international callbacks.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="primary-city" class="form-label">Primary Residence / Jurisdiction</label>
+                <input
+                  type="text"
+                  id="primary-city"
+                  name="jurisdiction"
+                  class="form-control"
+                  list="jurisdiction-options"
+                  placeholder="New York, London, Zurich..."
+                >
+                <datalist id="jurisdiction-options">
+                  <option value="New York, United States"></option>
+                  <option value="Los Angeles, United States"></option>
+                  <option value="London, United Kingdom"></option>
+                  <option value="Geneva, Switzerland"></option>
+                  <option value="Zurich, Switzerland"></option>
+                  <option value="Paris, France"></option>
+                  <option value="Milan, Italy"></option>
+                </datalist>
+              </div>
+
+              <div class="form-field form-field-full">
+                <span class="form-label">Preferred Communication Channel</span>
+                <div class="choice-group" role="radiogroup" aria-label="Preferred Communication Channel">
+                  <label class="choice-pill">
+                    <input type="radio" name="contact_channel" value="email" checked>
+                    <span>Direct Email</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="radio" name="contact_channel" value="phone">
+                    <span>Private Telephone Call</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="radio" name="contact_channel" value="advisor-desk">
+                    <span>Through Legal / Family Office</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">
+              <span class="legend-step">02</span>
+              Mandate &amp; Portfolio Criteria
+            </legend>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="inquiry-type" class="form-label">Inquiry Purpose <span class="req-mark">*</span></label>
+                <select id="inquiry-type" name="inquiry_type" class="form-control" required>
+                  <option value="" disabled selected>Select a mandate...</option>
+                  <optgroup label="Acquisition Services">
+                    <option value="viewing">Schedule Private Residence Viewing</option>
+                    <option value="off-market">Private Off-Market Acquisition Search</option>
+                    <option value="dossier">Request Architectural &amp; Financial Dossier</option>
+                  </optgroup>
+                  <optgroup label="Representation &amp; Valuation">
+                    <option value="sell-mandate">Confidential Sale Representation</option>
+                    <option value="valuation">Architectural Appraisal &amp; Advisory</option>
+                    <option value="press">Architectural Monograph / Press</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="target-estate" class="form-label">Specific Residence or Region</label>
+                <select id="target-estate" name="target_estate" class="form-control">
+                  <option value="general">Open Portfolio / Multiple Regions</option>
+                  <option value="villa-solara">Villa Solara — Montecito ($24.5M)</option>
+                  <option value="casa-mirador">Casa Mirador — Paradise Valley ($16.8M)</option>
+                  <option value="mercer-terrace">The Mercer Terrace — Tribeca ($19.2M)</option>
+                  <option value="villa-aurelia">Villa Aurelia — Lake Como ($29.0M)</option>
+                  <option value="bastide-clair">Bastide Saint-Clair — Provence ($14.25M)</option>
+                  <option value="pavilion-solis">Pavilion Solis — Palm Springs ($11.9M)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="valuation-range" class="form-label">Indicative Budget / Valuation <span class="req-mark">*</span></label>
+                <select id="valuation-range" name="budget" class="form-control" required>
+                  <option value="" disabled selected>Select valuation tier...</option>
+                  <option value="5m-10m">$5,000,000 – $10,000,000</option>
+                  <option value="10m-20m">$10,000,000 – $20,000,000</option>
+                  <option value="20m-35m">$20,000,000 – $35,000,000</option>
+                  <option value="35m-plus">$35,000,000+</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="min-bedrooms" class="form-label">Minimum Bedroom Suites</label>
+                <input
+                  type="number"
+                  id="min-bedrooms"
+                  name="min_bedrooms"
+                  class="form-control"
+                  min="1"
+                  max="20"
+                  value="4"
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="target-date" class="form-label">Preferred Tour or Target Date</label>
+                <input type="date" id="target-date" name="preferred_date" class="form-control">
+              </div>
+
+              <div class="form-field">
+                <label for="preferred-advisor" class="form-label">Preferred Senior Advisor</label>
+                <select id="preferred-advisor" name="advisor" class="form-control">
+                  <option value="any">Assign Regional Specialist</option>
+                  <option value="marcus">Marcus Valencourt (Coastal &amp; West)</option>
+                  <option value="elena">Elena Rostova (NY &amp; Europe)</option>
+                  <option value="desk">Private Family Office Desk</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <span class="form-label">Architectural Typologies of Interest</span>
+                <div class="choice-group" role="group" aria-label="Architectural Typologies">
+                  <label class="choice-pill">
+                    <input type="checkbox" name="style" value="villa" checked>
+                    <span>Coastal Villas</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="checkbox" name="style" value="penthouse">
+                    <span>Skyline Penthouses</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="checkbox" name="style" value="modernist">
+                    <span>Modernist Icons</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="checkbox" name="style" value="country">
+                    <span>Country Estates</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="checkbox" name="style" value="land">
+                    <span>Private Land &amp; Vineyards</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">
+              <span class="legend-step">03</span>
+              Viewing &amp; Acquisition Readiness
+            </legend>
+
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <span class="form-label">Preferred Consultation Format</span>
+                <div class="choice-card-grid" role="radiogroup" aria-label="Consultation Format">
+                  <label class="choice-card">
+                    <input type="radio" name="consultation_format" value="in-person" checked>
+                    <span class="choice-card-box">
+                      <strong>Private In-Person Tour</strong>
+                      <small>Chauffeured or gated arrival coordinated with your advisor.</small>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input type="radio" name="consultation_format" value="virtual">
+                    <span class="choice-card-box">
+                      <strong>Live Virtual Walkthrough</strong>
+                      <small>Real-time architectural tour led directly on site.</small>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input type="radio" name="consultation_format" value="dossier">
+                    <span class="choice-card-box">
+                      <strong>Dossier &amp; Floorplans</strong>
+                      <small>Digital architectural package prior to scheduling travel.</small>
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-field form-field-full">
+                <span class="form-label">Acquisition Structure</span>
+                <div class="choice-group" role="radiogroup" aria-label="Acquisition Structure">
+                  <label class="choice-pill">
+                    <input type="radio" name="financing" value="cash" checked>
+                    <span>All-Cash Principal</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="radio" name="financing" value="private-bank">
+                    <span>Private Bank Financing</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="radio" name="financing" value="trust">
+                    <span>Trust / Family Office</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="radio" name="financing" value="selling">
+                    <span>Representing a Property Sale</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">
+              <span class="legend-step">04</span>
+              Architectural Notes &amp; Confidentiality
+            </legend>
+
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <label for="brief-notes" class="form-label">Requirements &amp; Provenance Notes <span class="req-mark">*</span></label>
+                <textarea
+                  id="brief-notes"
+                  name="notes"
+                  class="form-control"
+                  placeholder="Share architectural preferences, acreage or privacy needs, helipad or equestrian requirements, or details of an estate you wish to value..."
+                  minlength="20"
+                  required
+                ></textarea>
+                <span class="field-hint">Minimum 20 characters so your advisor can prepare tailored dossiers.</span>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label class="consent-check">
+                  <input type="checkbox" name="confidentiality_consent" required>
+                  <span>
+                    I acknowledge Valencourt Estates' strict client confidentiality standards and authorize a senior partner to respond regarding this inquiry. <span class="req-mark">*</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <span class="field-hint">Fields marked with <span class="req-mark">*</span> are required.</span>
+            <div class="form-action-buttons">
+              <button type="reset" class="btn btn-outline">Reset Brief</button>
+              <button type="submit" class="btn btn-bronze">Submit Private Inquiry</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Offices & Hours Sidebar -->
+        <aside aria-label="Global Private Offices">
+          <div class="office-card">
+            <span class="eyebrow">Direct Concierge</span>
+            <h2 class="card-title">Global Private Offices</h2>
+            <p style="font-size: 0.9rem; color: var(--ink-secondary);">
+              Appointments are welcomed in person at our regional salons or virtually across time zones.
+            </p>
+
+            <div class="office-list">
+              <div class="office-item">
+                <h3>Beverly Hills</h3>
+                <p>9454 Wilshire Boulevard, Suite 800</p>
+                <p style="color: var(--accent-bronze); font-weight: 600;">+1 (310) 555-0140</p>
+              </div>
+
+              <div class="office-item">
+                <h3>New York</h3>
+                <p>712 Fifth Avenue, 28th Floor</p>
+                <p style="color: var(--accent-bronze); font-weight: 600;">+1 (212) 555-0188</p>
+              </div>
+
+              <div class="office-item">
+                <h3>London</h3>
+                <p>24 Mount Street, Mayfair W1K 2TH</p>
+                <p style="color: var(--accent-bronze); font-weight: 600;">+44 20 7946 0921</p>
+              </div>
+
+              <div class="office-item">
+                <h3>Geneva</h3>
+                <p>Rue du Rhône 42, 1204 Genève</p>
+                <p style="color: var(--accent-bronze); font-weight: 600;">+41 22 555 0175</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-card">
+            <span class="eyebrow">Response SLA</span>
+            <h3 class="card-title">Private Desk Hours</h3>
+            <div class="table-wrap" style="margin-top: 1rem;">
+              <table class="data-table" style="min-width: 100%;">
+                <tbody>
+                  <tr>
+                    <td>Mon – Fri</td>
+                    <td><strong>08:30 – 19:30</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Saturday</td>
+                    <td><strong>10:00 – 17:00</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Sunday</td>
+                    <td><strong>Private Tour Only</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-name">Valencourt</span>
+            <span class="brand-tag">Private Estates &amp; Architecture</span>
+          </a>
+          <p>
+            Representing significant residential architecture, coastal compounds, and historic estates since 1994.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Portfolio</a></li>
+            <li><a href="property-detail.html">Residence Showcase</a></li>
+            <li><a href="about.html">The Firm</a></li>
+            <li><a href="agents.html">Senior Advisors</a></li>
+            <li><a href="contact.html">Private Inquiry</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Private Offices</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Beverly Hills — 9454 Wilshire Blvd</a></li>
+            <li><a href="contact.html">New York — 712 Fifth Avenue</a></li>
+            <li><a href="contact.html">London — 24 Mount Street, Mayfair</a></li>
+            <li><a href="contact.html">Geneva — Rue du Rhône 42</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Private Dispatch</h3>
+          <p style="font-size: 0.88rem; color: var(--ink-inverse-muted); margin-bottom: 0.75rem;">
+            Receive quarterly architectural monographs and off-market previews.
+          </p>
+          <form class="newsletter-form" action="thank-you.html" method="get">
+            <label for="footer-email" class="skip-link">Email address</label>
+            <input type="email" id="footer-email" name="newsletter_email" placeholder="principal@domain.com" required>
+            <button type="submit" class="btn btn-bronze btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Valencourt Estates LLP. All rights reserved.</span>
+        <span>Crafted exclusively with semantic HTML &amp; CSS.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
